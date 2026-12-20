@@ -33,7 +33,8 @@ CMAKE_MAKE_PROGRAM_FLAG := $(if $(CMAKE_MAKE_PROGRAM),-DCMAKE_MAKE_PROGRAM="$(CM
 
 # ROM database generator (downloads the latest softwaredb from Vampier's ROM DB)
 PYTHON ?= python
-ROMDB_GEN := ../tools/gen_romdb.py
+ROMDB_GEN := ../../../2350/software/explorer.pio/openmsx/gen_romdb.py
+# ../../../2350/software/explorer.pio/openmsx/gen_romdb.py
 
 .PHONY: all msx pico tool openmsx romupdate clean
 
